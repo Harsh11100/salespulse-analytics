@@ -1,0 +1,195 @@
+Order ID,Order Date,Product Name,Category,Region,Quantity,Sales,Profit
+SO-10001,2025-01-01,Laptop Stand,Electronics,North,2,2848,797
+SO-10006,2025-01-07,A4 Paper Box,Office Supplies,West,11,15950,2258
+SO-10011,2025-01-16,Gel Pen Pack,Office Supplies,South,9,2160,778
+SO-10016,2025-01-21,Wireless Mouse,Electronics,South,2,1438,216
+SO-10021,2025-01-28,A4 Paper Box,Office Supplies,North,9,13050,2046
+SO-10021,2025-01-28,Mechanical Keyboard,Electronics,North,3,8398,30
+SO-10021,2025-01-28,Filing Cabinet,Furniture,North,2,12998,1480
+SO-10026,2025-02-03,Standing Desk,Furniture,West,2,31998,2315
+SO-10026,2025-02-03,A4 Paper Box,Office Supplies,West,12,17400,2297
+SO-10031,2025-02-10,Wireless Mouse,Electronics,West,12,9588,2022
+SO-10036,2025-02-16,Wireless Mouse,Electronics,West,6,4554,889
+SO-10041,2025-02-24,Label Printer,Office Supplies,South,3,11970,1444
+SO-10041,2025-02-24,Laptop Stand,Electronics,South,6,8544,2307
+SO-10046,2025-03-05,Webcam HD,Electronics,North,2,4748,494
+SO-10046,2025-03-05,Label Printer,Office Supplies,North,3,12600,2171
+SO-10051,2025-03-08,Mechanical Keyboard,Electronics,North,3,10497,2064
+SO-10056,2025-03-12,24-inch Monitor,Electronics,North,2,20898,1434
+SO-10061,2025-03-19,Bookshelf,Furniture,South,1,4999,518
+SO-10066,2025-03-23,Mechanical Keyboard,Electronics,South,2,6648,995
+SO-10066,2025-03-23,Filing Cabinet,Furniture,South,3,19497,2477
+SO-10071,2025-03-27,Filing Cabinet,Furniture,North,3,19497,2627
+SO-10076,2025-04-05,Webcam HD,Electronics,West,11,24740,1733
+SO-10081,2025-04-12,A4 Paper Box,Office Supplies,West,1,1160,-66
+SO-10086,2025-04-21,USB-C Hub,Electronics,West,12,20509,3310
+SO-10091,2025-04-25,A4 Paper Box,Office Supplies,West,1,1450,192
+SO-10096,2025-05-01,Wireless Mouse,Electronics,North,10,7191,1048
+SO-10096,2025-05-01,Notebook Bundle,Office Supplies,North,12,6240,1786
+SO-10101,2025-05-07,Stapler Set,Office Supplies,South,2,700,237
+SO-10101,2025-05-07,Label Printer,Office Supplies,South,3,10080,-142
+SO-10106,2025-05-11,Label Printer,Office Supplies,South,3,12600,2264
+SO-10111,2025-05-18,Webcam HD,Electronics,South,1,2499,386
+SO-10111,2025-05-18,Notebook Bundle,Office Supplies,South,6,3120,813
+SO-10116,2025-05-24,Stapler Set,Office Supplies,West,8,2520,606
+SO-10121,2025-05-29,Desk Lamp,Furniture,West,1,1139,283
+SO-10121,2025-05-29,A4 Paper Box,Office Supplies,West,3,4350,698
+SO-10126,2025-06-02,Filing Cabinet,Furniture,South,1,6499,853
+SO-10131,2025-06-09,Wireless Mouse,Electronics,West,3,2397,496
+SO-10136,2025-06-17,Noise-Cancelling Headset,Electronics,South,1,5224,747
+SO-10141,2025-06-23,USB-C Hub,Electronics,West,1,1899,488
+SO-10146,2025-06-28,Stapler Set,Office Supplies,East,10,3500,1061
+SO-10151,2025-07-04,Wireless Mouse,Electronics,West,6,4794,1115
+SO-10151,2025-07-04,Webcam HD,Electronics,West,11,27489,4613
+SO-10156,2025-07-10,Webcam HD,Electronics,East,6,14244,1610
+SO-10161,2025-07-18,Mechanical Keyboard,Electronics,East,1,3499,756
+SO-10161,2025-07-18,Wireless Mouse,Electronics,East,11,7031,347
+SO-10161,2025-07-18,Label Printer,Office Supplies,East,1,4200,679
+SO-10166,2025-07-23,Laptop Stand,Electronics,South,4,5996,1905
+SO-10171,2025-07-26,Bookshelf,Furniture,North,3,14997,1867
+SO-10176,2025-08-04,Wireless Mouse,Electronics,West,2,1598,376
+SO-10176,2025-08-04,Stapler Set,Office Supplies,West,6,2100,634
+SO-10181,2025-08-09,Laptop Stand,Electronics,East,10,14990,4630
+SO-10186,2025-08-13,24-inch Monitor,Electronics,North,3,32997,4230
+SO-10186,2025-08-13,Bookshelf,Furniture,North,2,9998,1170
+SO-10191,2025-08-19,A4 Paper Box,Office Supplies,East,3,4350,711
+SO-10196,2025-08-24,Gel Pen Pack,Office Supplies,South,3,720,265
+SO-10201,2025-08-30,Noise-Cancelling Headset,Electronics,South,1,5499,1000
+SO-10206,2025-09-04,Notebook Bundle,Office Supplies,South,3,1482,334
+SO-10206,2025-09-04,Noise-Cancelling Headset,Electronics,South,2,10998,2080
+SO-10211,2025-09-13,Mechanical Keyboard,Electronics,West,3,10497,2063
+SO-10211,2025-09-13,Noise-Cancelling Headset,Electronics,West,3,14847,1591
+SO-10216,2025-09-20,Whiteboard,Office Supplies,South,5,8800,-103
+SO-10221,2025-09-24,Stapler Set,Office Supplies,South,3,998,277
+SO-10221,2025-09-24,Noise-Cancelling Headset,Electronics,South,2,10998,2151
+SO-10226,2025-10-01,Webcam HD,Electronics,South,11,26115,2577
+SO-10226,2025-10-01,Noise-Cancelling Headset,Electronics,South,2,10998,1764
+SO-10231,2025-10-05,Notebook Bundle,Office Supplies,North,12,4992,325
+SO-10231,2025-10-05,Webcam HD,Electronics,North,2,4998,853
+SO-10231,2025-10-05,Stapler Set,Office Supplies,North,6,2100,653
+SO-10236,2025-10-10,A4 Paper Box,Office Supplies,South,5,7250,1168
+SO-10236,2025-10-10,Notebook Bundle,Office Supplies,South,4,2080,534
+SO-10241,2025-10-15,Label Printer,Office Supplies,South,2,6720,-157
+SO-10246,2025-10-19,Mechanical Keyboard,Electronics,West,3,9972,1599
+SO-10251,2025-10-25,Standing Desk,Furniture,South,2,31998,2738
+SO-10256,2025-10-30,Mechanical Keyboard,Electronics,South,2,6648,1104
+SO-10261,2025-11-03,Noise-Cancelling Headset,Electronics,South,2,10998,2093
+SO-10266,2025-11-06,Webcam HD,Electronics,West,7,15744,1394
+SO-10266,2025-11-06,Gel Pen Pack,Office Supplies,West,12,2592,691
+SO-10271,2025-11-09,USB-C Hub,Electronics,North,1,1519,89
+SO-10271,2025-11-09,Gel Pen Pack,Office Supplies,North,11,2640,964
+SO-10271,2025-11-09,A4 Paper Box,Office Supplies,North,11,15950,2126
+SO-10276,2025-11-13,Laptop Stand,Electronics,North,4,5696,1415
+SO-10281,2025-11-18,Webcam HD,Electronics,North,7,17493,2889
+SO-10286,2025-11-22,Notebook Bundle,Office Supplies,East,9,4446,1071
+SO-10291,2025-11-26,Notebook Bundle,Office Supplies,North,12,5928,1353
+SO-10291,2025-11-26,USB-C Hub,Electronics,North,12,22788,5994
+SO-10291,2025-11-26,Ergonomic Chair,Furniture,North,3,25647,1947
+SO-10296,2025-12-01,Mechanical Keyboard,Electronics,North,3,10497,1908
+SO-10301,2025-12-06,Laptop Stand,Electronics,North,12,17089,4292
+SO-10301,2025-12-06,Gel Pen Pack,Office Supplies,North,2,456,153
+SO-10306,2025-12-10,24-inch Monitor,Electronics,North,2,19798,30
+SO-10311,2025-12-16,Gel Pen Pack,Office Supplies,West,10,2160,629
+SO-10311,2025-12-16,Webcam HD,Electronics,West,3,7497,1227
+SO-10316,2025-12-22,Standing Desk,Furniture,West,3,38398,-4908
+SO-10316,2025-12-22,Whiteboard,Office Supplies,West,4,8360,1519
+SO-10316,2025-12-22,Laptop Stand,Electronics,West,12,17988,5164
+SO-10321,2025-12-26,Gel Pen Pack,Office Supplies,West,8,1920,699
+SO-10321,2025-12-26,24-inch Monitor,Electronics,West,2,17598,-2135
+SO-10326,2026-01-01,Laptop Stand,Electronics,South,9,13491,3978
+SO-10326,2026-01-01,Mechanical Keyboard,Electronics,South,2,6998,1383
+SO-10331,2026-01-06,Label Printer,Office Supplies,West,1,3780,253
+SO-10336,2026-01-10,Whiteboard,Office Supplies,South,6,13200,2940
+SO-10341,2026-01-14,USB-C Hub,Electronics,West,10,18990,5097
+SO-10341,2026-01-14,Desk Lamp,Furniture,West,6,7194,2111
+SO-10346,2026-01-18,Desk Lamp,Furniture,West,10,11990,3446
+SO-10346,2026-01-18,Bookshelf,Furniture,West,2,9498,744
+SO-10351,2026-01-22,Wireless Mouse,Electronics,South,11,8789,2090
+SO-10356,2026-01-27,Gel Pen Pack,Office Supplies,North,1,228,73
+SO-10361,2026-02-01,Label Printer,Office Supplies,North,1,4200,649
+SO-10361,2026-02-01,Wireless Mouse,Electronics,North,9,7191,1640
+SO-10361,2026-02-01,Laptop Stand,Electronics,North,11,16489,4895
+SO-10366,2026-02-10,Laptop Stand,Electronics,West,2,2998,881
+SO-10366,2026-02-10,USB-C Hub,Electronics,West,8,15192,3729
+SO-10366,2026-02-10,Stapler Set,Office Supplies,West,11,3465,796
+SO-10371,2026-02-16,Standing Desk,Furniture,South,1,15199,525
+SO-10376,2026-02-22,Whiteboard,Office Supplies,West,12,26400,5119
+SO-10381,2026-03-03,A4 Paper Box,Office Supplies,East,7,9642,1058
+SO-10386,2026-03-06,Notebook Bundle,Office Supplies,West,5,2340,434
+SO-10386,2026-03-06,Wireless Mouse,Electronics,West,1,799,162
+SO-10391,2026-03-12,Mechanical Keyboard,Electronics,North,3,9447,842
+SO-10396,2026-03-15,Ergonomic Chair,Furniture,West,3,24297,952
+SO-10401,2026-03-19,Bookshelf,Furniture,East,1,4999,461
+SO-10406,2026-03-22,Label Printer,Office Supplies,East,3,12600,2369
+SO-10411,2026-03-27,Stapler Set,Office Supplies,North,3,1050,325
+SO-10416,2026-04-02,Laptop Stand,Electronics,South,8,9594,979
+SO-10416,2026-04-02,Gel Pen Pack,Office Supplies,South,2,480,163
+SO-10421,2026-04-08,Desk Lamp,Furniture,North,3,3417,814
+SO-10421,2026-04-08,Mechanical Keyboard,Electronics,North,3,10497,1946
+SO-10426,2026-04-14,Noise-Cancelling Headset,Electronics,West,3,16497,3157
+SO-10431,2026-04-19,Filing Cabinet,Furniture,North,3,19497,2772
+SO-10436,2026-04-24,24-inch Monitor,Electronics,East,1,10449,869
+SO-10441,2026-05-02,USB-C Hub,Electronics,North,10,18990,4501
+SO-10446,2026-05-05,Stapler Set,Office Supplies,West,6,2100,705
+SO-10451,2026-05-09,Gel Pen Pack,Office Supplies,North,8,1536,303
+SO-10456,2026-05-13,Label Printer,Office Supplies,North,3,12600,2049
+SO-10461,2026-05-18,Mechanical Keyboard,Electronics,South,2,6998,1348
+SO-10461,2026-05-18,24-inch Monitor,Electronics,South,3,31347,2008
+SO-10466,2026-05-26,Desk Lamp,Furniture,South,7,8393,2397
+SO-10471,2026-05-31,Gel Pen Pack,Office Supplies,West,3,720,256
+SO-10476,2026-06-06,Laptop Stand,Electronics,East,12,17988,5711
+SO-10481,2026-06-12,Laptop Stand,Electronics,East,8,11992,3618
+SO-10486,2026-06-17,Noise-Cancelling Headset,Electronics,South,3,16497,3191
+SO-10491,2026-06-23,Standing Desk,Furniture,South,3,45597,1303
+SO-10496,2026-06-26,Laptop Stand,Electronics,West,1,1199,156
+SO-10501,2026-06-30,A4 Paper Box,Office Supplies,West,10,13775,1182
+SO-10501,2026-06-30,Stapler Set,Office Supplies,West,2,665,201
+SO-10506,2026-07-03,Mechanical Keyboard,Electronics,South,2,6998,1396
+SO-10506,2026-07-03,Gel Pen Pack,Office Supplies,South,9,2052,668
+SO-10511,2026-07-09,24-inch Monitor,Electronics,East,1,10449,822
+SO-10516,2026-07-14,Notebook Bundle,Office Supplies,East,5,2340,455
+SO-10521,2026-07-20,Label Printer,Office Supplies,West,3,12600,2283
+SO-10526,2026-07-27,Ergonomic Chair,Furniture,West,3,26997,4066
+SO-10531,2026-07-31,Ergonomic Chair,Furniture,East,1,8099,384
+SO-10536,2026-08-06,Notebook Bundle,Office Supplies,North,5,2600,659
+SO-10536,2026-08-06,Mechanical Keyboard,Electronics,North,1,3324,540
+SO-10541,2026-08-16,Wireless Mouse,Electronics,East,8,6072,989
+SO-10541,2026-08-16,Notebook Bundle,Office Supplies,East,7,3640,959
+SO-10541,2026-08-16,Standing Desk,Furniture,East,1,15199,762
+SO-10546,2026-08-23,Whiteboard,Office Supplies,West,12,26400,5453
+SO-10546,2026-08-23,Standing Desk,Furniture,West,2,31998,3457
+SO-10551,2026-08-28,Whiteboard,Office Supplies,South,4,8800,1769
+SO-10556,2026-09-03,Label Printer,Office Supplies,South,3,12600,2355
+SO-10556,2026-09-03,Notebook Bundle,Office Supplies,South,3,1560,440
+SO-10561,2026-09-09,Bookshelf,Furniture,South,3,14247,704
+SO-10561,2026-09-09,Label Printer,Office Supplies,South,3,12600,2135
+SO-10561,2026-09-09,Filing Cabinet,Furniture,South,2,12998,1857
+SO-10566,2026-09-14,USB-C Hub,Electronics,North,12,22788,5811
+SO-10571,2026-09-18,Bookshelf,Furniture,South,1,4999,642
+SO-10571,2026-09-18,Laptop Stand,Electronics,South,12,17988,5655
+SO-10571,2026-09-18,Whiteboard,Office Supplies,South,8,17600,3712
+SO-10576,2026-09-24,Notebook Bundle,Office Supplies,North,3,1404,280
+SO-10581,2026-09-28,24-inch Monitor,Electronics,North,1,10999,1291
+SO-10581,2026-09-28,Webcam HD,Electronics,North,8,19992,3051
+SO-10586,2026-10-03,Label Printer,Office Supplies,East,1,3990,440
+SO-10586,2026-10-03,Gel Pen Pack,Office Supplies,East,7,1596,531
+SO-10591,2026-10-06,Ergonomic Chair,Furniture,West,1,8549,726
+SO-10596,2026-10-10,24-inch Monitor,Electronics,West,1,10999,1417
+SO-10596,2026-10-10,Mechanical Keyboard,Electronics,West,3,9972,1557
+SO-10596,2026-10-10,Notebook Bundle,Office Supplies,West,3,1482,327
+SO-10601,2026-10-12,Standing Desk,Furniture,North,1,15199,725
+SO-10606,2026-10-16,Label Printer,Office Supplies,North,2,8400,1314
+SO-10611,2026-10-18,Noise-Cancelling Headset,Electronics,North,2,10998,1951
+SO-10616,2026-10-24,Mechanical Keyboard,Electronics,West,3,8398,174
+SO-10621,2026-10-27,Laptop Stand,Electronics,East,2,2998,922
+SO-10621,2026-10-27,Bookshelf,Furniture,East,2,9498,679
+SO-10626,2026-10-30,Label Printer,Office Supplies,South,1,4200,779
+SO-10631,2026-11-04,24-inch Monitor,Electronics,South,2,17598,-1655
+SO-10631,2026-11-04,Noise-Cancelling Headset,Electronics,South,2,10998,1837
+SO-10636,2026-11-06,Laptop Stand,Electronics,South,4,5996,1732
+SO-10641,2026-11-09,Mechanical Keyboard,Electronics,North,2,6998,1502
+SO-10646,2026-11-12,Filing Cabinet,Furniture,South,2,12348,1027
+SO-10651,2026-11-17,Standing Desk,Furniture,North,3,45597,2556
+SO-10656,2026-11-23,Bookshelf,Furniture,East,1,4999,583
+SO-10661,2026-11-26,Label Printer,Office Supplies,South,2,8400,1397
+SO-10666,2026-11-29,Filing Cabinet,Furniture,South,2,12998,1506
