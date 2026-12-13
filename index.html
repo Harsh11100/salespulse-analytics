@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The browser blocks this page from sending data to any other server. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cdn.jsdelivr.net https://cdn.sheetjs.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>SalesPulse Analytics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">SalesPulse<span>Analytics</span></div>
+    <nav aria-label="Sections">
+      <button data-view="overview" class="active">Overview</button>
+      <button data-view="analytics">Sales Analytics</button>
+      <button data-view="data">Data Management</button>
+      <button data-view="about">About</button>
+    </nav>
+    <p class="privacy">Your files stay in this browser.</p>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div>
+        <h1 id="title">Overview</h1>
+        <p id="source" class="muted">No data loaded</p>
+      </div>
+      <div class="actions">
+        <label class="inline">Currency
+          <select id="currency">
+            <option value="INR">₹ INR</option>
+            <option value="USD">$ USD</option>
+            <option value="EUR">€ EUR</option>
+            <option value="GBP">£ GBP</option>
+          </select>
+        </label>
+        <button id="demo" class="btn">Load Demo Data</button>
+        <label class="btn primary">Upload file
+          <input id="file" type="file" accept=".csv,.xlsx" hidden>
+        </label>
+      </div>
+    </header>
+
+    <div id="message" class="message" role="alert" hidden></div>
+    <div id="loading" class="loading" hidden><span class="spinner"></span>Reading data…</div>
+
+    <section id="filters" class="filters" hidden aria-label="Filters">
+      <label>From<input type="date" id="from"></label>
+      <label>To<input type="date" id="to"></label>
+      <label>Category<select id="category"></select></label>
+      <label>Region<select id="region"></select></label>
+      <button id="reset" class="btn">Reset filters</button>
+      <span class="spacer"></span>
+      <button id="export-data" class="btn">Download data (CSV)</button>
+      <button id="export-summary" class="btn">Download summary (CSV)</button>
+    </section>
+
+    <section id="empty" class="card empty">
+      <h2>Start with your sales data</h2>
+      <p>Upload a CSV or Excel file, or load the demo data to look around.</p>
+      <p class="muted">Columns needed: Order ID, Order Date, Product Name, Category, Region, Sales, Profit. Quantity is optional.</p>
+    </section>
+
+    <section id="mapping" class="card" hidden>
+      <h2>Match your columns</h2>
+      <p class="muted">Choose which column in your file holds each field, then select Apply.</p>
+      <div id="map-fields" class="map-grid"></div>
+      <label class="inline">Date order
+        <select id="date-order">
+          <option value="auto">Detect automatically</option>
+          <option value="dmy">Day / Month / Year</option>
+          <option value="mdy">Month / Day / Year</option>
+        </select>
+      </label>
+      <button id="apply-map" class="btn primary">Apply</button>
+    </section>
+
+    <div id="content" hidden>
+      <div id="kpis" class="kpis"></div>
+      <div id="nomatch" class="card" hidden>No records match these filters. Try Reset filters.</div>
+
+      <section class="view" data-view="overview">
+        <div class="grid">
+          <article class="card wide"><h2>Monthly revenue</h2><div id="c-revenue" class="chart"></div></article>
+          <article class="card"><h2>Revenue by category</h2><div id="c-category" class="chart"></div></article>
+          <article class="card"><h2>Sales by region</h2><div id="c-region" class="chart"></div></article>
+        </div>
+      </section>
+
+      <section class="view" data-view="analytics" hidden>
+        <div class="grid">
+          <article class="card wide"><h2>Monthly profit</h2><div id="c-profit" class="chart"></div></article>
+          <article class="card wide"><h2>Top 10 products by revenue</h2><div id="c-top" class="chart tall"></div></article>
+          <article class="card"><h2>Profit by category</h2><div id="c-catprofit" class="chart"></div></article>
+          <article class="card"><h2>Profit margin by region</h2><div id="c-regmargin" class="chart"></div></article>
+          <article class="card wide"><h2>Product profitability</h2><p class="muted">Lowest margin first.</p><div class="scroll"><table id="t-products"></table></div></article>
+        </div>
+      </section>
+
+      <section class="view" data-view="data" hidden>
+        <div class="grid">
+          <article class="card wide">
+            <h2>Data quality</h2>
+            <div id="quality"></div>
+            <label class="check"><input type="checkbox" id="dedupe"> Leave out exact duplicate rows</label>
+          </article>
+          <article class="card wide"><h2>Column matching</h2><p id="matched" class="muted"></p><button id="edit-map" class="btn">Change columns</button></article>
+          <article class="card wide">
+            <h2>Data preview</h2>
+            <p class="muted" id="preview-note"></p>
+            <div class="scroll"><table id="t-preview"></table></div>
+            <div class="pager"><button id="prev" class="btn">Previous</button><span id="page"></span><button id="next" class="btn">Next</button></div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <section class="view" data-view="about" hidden>
+      <div class="card">
+        <h2>About SalesPulse</h2>
+        <p>SalesPulse turns a sales file into revenue, profit, product and region reports.</p>
+        <h3>How the numbers are calculated</h3>
+        <ul>
+          <li><b>Total revenue</b>: sum of Sales.</li>
+          <li><b>Total profit</b>: sum of Profit.</li>
+          <li><b>Total orders</b>: number of different Order IDs.</li>
+          <li><b>Average order value</b>: revenue ÷ orders.</li>
+          <li><b>Profit margin</b>: profit ÷ revenue.</li>
+        </ul>
+        <h3>Privacy</h3>
+        <p>Files are read by your browser. Nothing is uploaded or saved, and closing or refreshing the page clears it.</p>
+        <p class="muted">The demo data is made up for illustration.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/plotly.js-basic-dist-min@2.35.2/plotly-basic.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
